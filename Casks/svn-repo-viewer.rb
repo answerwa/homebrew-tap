@@ -1,6 +1,6 @@
 cask "svn-repo-viewer" do
-  version "1.1.0"
-  sha256 "15e9236b873418aed958592df8574fd7fef7e369024d2e953aa94789355c1023"
+  version "1.2.0"
+  sha256 "ec52a2d5d8c6f88509a2fffbe894d6cd66b1889dec1b739340327e7df2640430"
 
   url "https://github.com/answerwa/svn-repo-viewer/releases/download/v#{version}/SvnRepoViewer-#{version}.zip"
   name "SvnRepoViewer"
